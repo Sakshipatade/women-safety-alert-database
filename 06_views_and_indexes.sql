@@ -1,5 +1,6 @@
 USE women_safety_db;
 
+
 -- View for joined emergency alert information
 CREATE OR REPLACE VIEW emergency_alert_report AS
 SELECT
@@ -37,15 +38,18 @@ CREATE INDEX idx_alert_status ON emergency_alerts(status);
 CREATE INDEX idx_complaint_status ON complaints(status);
 CREATE INDEX idx_complaint_date ON complaints(incident_date);
 
+
 -- Inspect indexes
 SHOW INDEX FROM emergency_alerts;
 SHOW INDEX FROM complaints;
+
 
 -- Inspect query execution plans
 EXPLAIN
 SELECT *
 FROM emergency_alerts
 WHERE location_id = 1;
+
 
 EXPLAIN
 SELECT *

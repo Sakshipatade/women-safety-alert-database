@@ -11,6 +11,8 @@ SELECT *
 FROM emergency_alerts
 WHERE status = 'Open';
 
+
+
 -- Find unresolved alerts
 SELECT alert_id, user_id, location_id, alert_type, status
 FROM emergency_alerts

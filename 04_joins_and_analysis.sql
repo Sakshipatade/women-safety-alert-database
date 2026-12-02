@@ -14,6 +14,9 @@ FROM emergency_alerts AS ea
 INNER JOIN users AS u ON ea.user_id = u.user_id
 INNER JOIN locations AS l ON ea.location_id = l.location_id;
 
+
+
+
 -- Complaint report with user and location details
 SELECT
     c.complaint_id,

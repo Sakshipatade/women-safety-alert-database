@@ -10,6 +10,7 @@ GROUP BY l.location_id, l.area_name
 HAVING COUNT(ea.alert_id) > 1
 ORDER BY total_alerts DESC;
 
+
 -- Locations with an alert count above the average across locations that have alerts
 SELECT
     l.area_name,
