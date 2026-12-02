@@ -1,5 +1,6 @@
 # Women Safety Alert Database
 
+
 A MySQL database project that demonstrates how emergency alerts and safety-related complaints can be stored, related, queried, and summarized using relational database concepts.
 
 > **Important:** This project uses fictional sample records only. It is an educational database demonstration, not a live emergency-response service. Sample counts must not be interpreted as verified real-world safety rankings.
