@@ -1,5 +1,6 @@
 -- Fictional sample data for demonstration.
 -- Run once after 01_create_database.sql on a fresh database.
+
 USE women_safety_db;
 
 INSERT INTO users (user_id, full_name, email) VALUES
@@ -8,6 +9,8 @@ INSERT INTO users (user_id, full_name, email) VALUES
 (3, 'Neha Patil', 'neha@example.com'),
 (4, 'Ananya Kulkarni', 'ananya@example.com'),
 (5, 'Riya Joshi', 'riya@example.com');
+
+
 
 INSERT INTO locations (location_id, area_name, city, state) VALUES
 (1, 'Kothrud', 'Pune', 'Maharashtra'),
